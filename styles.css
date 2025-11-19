@@ -1,0 +1,152 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px; /* Add some padding for smaller screens */
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+h1 {
+    color: #6750A4; /* Using a direct color instead of CSS variable */
+    text-align: center;
+}
+
+
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #49454F;
+}
+
+.input-group select,
+.input-group input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+.input-group input[type="number"] {
+    -moz-appearance: textfield; /* Firefox */
+}
+
+.input-group input[type="number"]::-webkit-outer-spin-button,
+.input-group input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+#height-ft-in-input {
+    display: flex;
+    gap: 1rem;
+}
+
+#height-ft-in-input .input-group {
+    flex: 1;
+}
+
+button {
+    width: 100%;
+    padding: 12px 20px;
+    background-color: #6750A4;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+
+    background-color: #4F378B;
+
+}
+
+
+
+.results-container {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 1rem;
+
+    width: 100%;
+
+}
+
+
+
+.result-card {
+
+    padding: 1.5rem;
+
+    background-color: #EADDFF;
+
+    border-radius: 8px;
+
+    color: #21005D;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 0.5rem;
+
+    text-align: center;
+
+}
+
+
+
+.result-card h2 {
+
+    color: #21005D;
+
+    margin: 0 0 0.5rem 0;
+
+    font-size: 1.2rem;
+
+}
+
+
+
+.result-card p {
+
+    margin: 0;
+
+    font-size: 1.1rem;
+
+}
+
+
+
+.result-card p small {
+
+    font-size: 0.8rem;
+
+}
